@@ -1,5 +1,5 @@
-a919fa0bd655631ffff89e23138bf917 *DESCRIPTION
-9266940dd181732f83068c0206012f6f *NAMESPACE
+c1f59e7d526f7e5caa9e11c71d1d7b5d *DESCRIPTION
+92afccabec2f4d7edc2daf5448bdcdc6 *NAMESPACE
 f9b8f19e2e2aedd37cf26b8d51d665a7 *R/calc_Aopt.R
 4062515fd358bf12ed05bf1f3d6c6716 *R/calc_Dopt.R
 765c569b8c6d76d695b63a86dca6b69a *R/calc_Eopt.R
@@ -16,12 +16,14 @@ a719d12254a849e41fb0f814ab8d2696 *R/gt_huang2020.R
 ec20988c0b83112ddbad1ffb04291186 *R/plot_equivalence.R
 d4f9fb6fbf4ba3752806fbab7bb78267 *R/plot_equivalence_maximin.R
 a9aaddfb6043a2b56c233078d6aef395 *R/rounding_combinations.R
-fd9505508619e0b49e4b5a2c8409a902 *R/rounding_gt_budget.R
+9a59ec02f25cc481fefcb83fd5edae89 *R/rounding_gt_budget.R
 9e4af0aa5a6cc8acc4e1d1917957a579 *R/rounding_maximin_exact.R
 a1e69905520910c8ee9c1883b843ea48 *R/rounding_subject_budget.R
 94d712873b7615f0068082da416afdad *R/util.R
-1de22a6ff6727244cf2582dd37ddb490 *README.md
-6ebc67270fc860d7deace79e85f552f3 *inst/WORDLIST
+2f7a40e0993fb5933be769f83a79d608 *README.md
+160318758ac2029a208ba3fb3762fbfb *inst/examples/example_calc_Eopt.R
+ab2badaed0f0bb863a419363fc83a84e *inst/examples/simple_nonlinear_Dopt.Rmd
+8412872c53d1354bd425fc8346cb318b *inst/examples/simple_nonlinear_Dopt.html
 2ed4967ddcad9517b6258fc484ec7305 *man/calc_Aopt.Rd
 cff62f9b2609f4a4341f693db711375e *man/calc_Dopt.Rd
 5a55e6d13e743bc70bd3a225c3c1277c *man/calc_Eopt.Rd
@@ -40,7 +42,7 @@ b91ab418be8b233527945946e83aa121 *man/gt_huang2020_cost.Rd
 f3322daf6a3bd67ff6fbea7567e446a4 *man/gt_huang2020_pi.Rd
 02b3540cc524abb42fa7ac4069f8ec2c *man/gt_huang2020_regressor.Rd
 63e31ec0e07a9e19744c0e8edba65267 *man/maximin_design_workflow.Rd
-5ec89164bc6c841dccd3ba7b1c43ac1f *man/plot_equivalence.Rd
+b5505a62e1ddb39bf28909b734866bd0 *man/plot_equivalence.Rd
 18bb41e1e546852c6720c5f59e201310 *man/plot_equivalence_maximin.Rd
 9934e0e2499826f6742bebe7e6a41d5a *man/round_gt_design_budget.Rd
 6680154050ec590c7e8da26737859d66 *man/round_gt_design_budget_maximin.Rd
@@ -51,7 +53,7 @@ c2a40a09c4ed30fe191d5c0fadf1d6d4 *man/rounding_run_size_combinations.Rd
 481110dd3bd24918a698c8b89c1b6e60 *tests/testthat.R
 2de7834ee3532b4947a1663661a837ea *tests/testthat/test-directional-derivatives.R
 b48034b49635d923f583adc202182539 *tests/testthat/test-dopt-gt.R
-b1c092e52249f0051bccc3b79db35acf *tests/testthat/test-huang2020-paper.R
+8c29d91441658331821b70e4f0da491a *tests/testthat/test-huang2020-paper.R
 a68ae0c303574a98950325e43e86c271 *tests/testthat/test-maximin-loss-ref.R
 ae7d1a362df49b452abd969e1ef45e82 *tests/testthat/test-maximin-workflow.R
 896fabae7fb066b77c56feb11dc28af4 *tests/testthat/test-rounding.R
